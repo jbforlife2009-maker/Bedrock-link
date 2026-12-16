@@ -6,6 +6,9 @@ Bedrock Link is an Android companion app designed to expand what's possible with
 
 Use custom resource packs, cosmetics, Vibrant Visuals, and additional customization features to make your Minecraft experience your own.
 
+ℹ️ How it works
+ Bedrock link uses a Microsoft account to request your selected server resource packs, then merges your texture packs into it, Then once you join the proxy it serves your merged packs and forwards you to your selected server 
+
 ✨ Features
 
 Custom Resource Packs
@@ -14,6 +17,8 @@ Custom Resource Packs
 - Customize your single-player worlds.
 - Use custom packs on supported multiplayer servers.
   
+ Single-player world custom resource and client fetuares 
+ -use your own texutre pack clients or texture packs in your own singleplayer world.
 
 Custom Cosmetics
 
@@ -63,7 +68,10 @@ Download the latest available version of Bedrock Link from the GitHub Releases p
 
 For updates, announcements, support, and community discussions, join the Discord:
 
-"Join the Bedrock Link Discord" (https://discord.gg/zqYfuZmxYN)
+Join the Bedrock Link Discord (https://discord.gg/zqYfuZmxYN)
+
+Subscribe to the YouTube channel
+   https://youtube.com/@bedrocklinkofficial?si=7EWVu_Loqge_dcZV
 
 ⚠️ Important Information
 
@@ -71,6 +79,7 @@ For updates, announcements, support, and community discussions, join the Discord
 - Some multiplayer servers may not support custom resource pack transfers.
 - Console cache must be cleared whenever selected packs are changed.
 - Microsoft account sign-in is required for features that retrieve server resource packs.
+- Please do NOT use your main Microsoft account to login, always use an alt account.
 - Online multiplayer may require the appropriate console online subscription.
 - Not every resource pack, server, or third-party client is guaranteed to be compatible.
 
